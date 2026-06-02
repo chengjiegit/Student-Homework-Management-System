@@ -11,6 +11,7 @@ public class ShwTest {
 
     @Test
     public void testMail() throws MessagingException {
+        //test git
         //EmailUtils.sendEmail("1157830249@qq.com", "主题内容", "test");
     }
 }
